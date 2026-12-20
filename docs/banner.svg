@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 228" role="img" aria-label="Smile Days">
+  <defs>
+    <linearGradient id="sea" x2="1" y2=".4">
+      <stop stop-color="#103c42"/><stop offset="1" stop-color="#217466"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="228" rx="26" fill="url(#sea)"/>
+  <g stroke="#b9f7dc" fill="none" opacity=".15">
+    <circle cx="922" cy="106" r="212"/><circle cx="922" cy="106" r="171"/>
+    <circle cx="922" cy="106" r="131"/><circle cx="922" cy="106" r="93"/>
+  </g>
+  <g transform="translate(62 55)">
+    <rect y="10" width="112" height="106" rx="24" fill="#e1fff1"/>
+    <path d="M29 3v20M83 3v20M31 68Q56 99 81 68" stroke="#14655a" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <circle cx="36" cy="49" r="5" fill="#14655a"/><circle cx="76" cy="49" r="5" fill="#14655a"/>
+  </g>
+  <text x="210" y="136" font-family="Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#fff">Smile Days</text>
+  <path d="M682 71Q860 270 1035 55" fill="none" stroke="#a9e6d0" stroke-width="3"/>
+  <g fill="#c9f5e6" stroke="#22695f" stroke-width="5">
+    <circle cx="682" cy="71" r="10"/><circle cx="772" cy="145" r="11"/>
+    <circle cx="860" cy="166" r="12"/><circle cx="948" cy="137" r="13"/>
+    <circle cx="1035" cy="55" r="15" fill="#ffda91"/>
+  </g>
+</svg>
