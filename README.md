@@ -8,18 +8,6 @@
 
 [使用与数据说明](docs/guide.md) · [编译和签名](docs/build.md) · [自动构建](.github/workflows/build.yml)
 
-## 界面预览
-
-以下为按应用布局绘制的示意图，日期、天数和牙套插画均为模拟数据。点击图片可放大查看。
-
-**首页 · 日子详情 · 全部照片 · 复诊时间轴**
-
-[![首页的佩戴天数与复诊节点、详情卡片、照片网格和复诊时间轴](docs/previews/overview.svg)](docs/previews/overview.svg)
-
-**编辑日子 · 添加照片 · 照片详情 · 桌面小组件**
-
-[![编辑起始日、核对照片日期、设置封面和两种尺寸的桌面小组件](docs/previews/tools.svg)](docs/previews/tools.svg)
-
 ## 从第一次记录开始
 
 1. 点「开始记录戴牙套的日子」，填写名称和起始日。当天计为第 0 天，跨过本地午夜后按自然日计数。
